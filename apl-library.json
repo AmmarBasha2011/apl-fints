@@ -1,0 +1,20 @@
+{
+  "name": "fints",
+  "package": "fints",
+  "version": "1.0.0",
+  "title": "مكتبة fints — مكتبة fints للغة APL للغة APL",
+  "description": "مكتبة fints للغة APL. كلمات عربية للغة APL تلف حزمة fints.",
+  "entry": "fints_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fints"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fints"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fints"
+}
