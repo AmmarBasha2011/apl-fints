@@ -3,7 +3,7 @@
  "package": "fints",
  "version": "1.0.0",
  "title": "مكتبة fints للغة APL",
- "description": "مكتبة fints للغة APL. كلمات عربية للغة APL تلف حزمة fints.",
+ "description": "التعامل مع الخدمات المصرفية الألمانية FinTS بأسماء عربية: الحقول المكتوبة وتسلسل المقاطع.",
  "entry": "fints_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
